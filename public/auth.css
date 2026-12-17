@@ -1,0 +1,73 @@
+.login-shell {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+}
+
+.login-card {
+    width: min(100%, 430px);
+    padding: 32px;
+    background: linear-gradient(145deg, rgba(24, 27, 54, 0.96), rgba(12, 15, 32, 0.94));
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    box-shadow: 0 28px 80px rgba(3, 7, 18, 0.48);
+    backdrop-filter: blur(20px);
+    animation: riseIn 0.7s cubic-bezier(.2, .75, .25, 1) both;
+}
+
+.login-card .brand {
+    margin-bottom: 30px;
+}
+
+.login-card h1 {
+    margin-bottom: 8px;
+}
+
+.login-card > p {
+    margin-bottom: 24px;
+}
+
+.login-card label {
+    display: block;
+    margin: 16px 0 8px;
+    color: var(--muted);
+}
+
+.login-card input {
+    width: 100%;
+    padding: 13px;
+    color: var(--text);
+    background: rgba(25, 29, 43, 0.88);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.login-card input:focus {
+    outline: none;
+    border-color: rgba(167, 139, 250, 0.75);
+    box-shadow: 0 0 0 4px rgba(124, 108, 255, 0.1);
+}
+
+.login-card button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 13px;
+    color: white;
+    background: var(--primary);
+    border: 0;
+    border-radius: 9px;
+    cursor: pointer;
+}
+
+.login-card button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+#loginStatus {
+    min-height: 20px;
+    margin-top: 12px;
+    color: #fca5a5;
+}

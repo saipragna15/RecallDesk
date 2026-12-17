@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RecallDesk | Intelligent Customer Support</title>
+    <link rel="stylesheet" href="style.css?v=20261217b">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="logo">R</div>
+            <div>
+                <h2>RecallDesk</h2>
+                <small>Intelligence that remembers.</small>
+            </div>
+        </div>
+
+        <div class="section-label">WORKSPACE</div>
+
+        <label>Select Business</label>
+        <select id="businessSelect"></select>
+
+        <label>Select Customer</label>
+        <select id="customerSelect"></select>
+
+        <div class="profile">
+            <div class="avatar" id="avatar">R</div>
+            <h3 id="customerName">Select customer</h3>
+            <p id="customerId">Customer ID</p>
+            <span class="status">Customer workspace</span>
+        </div>
+
+        <div class="section-label">MEMORY ENGINE</div>
+
+        <div class="memory-toggle">
+            <div>
+                <strong>AI Memory</strong>
+                <small>Powered by Hindsight</small>
+            </div>
+            <label class="switch">
+                <input type="checkbox" id="memoryToggle" checked>
+                <span class="slider"></span>
+            </label>
+        </div>
+
+        <a href="/compare.html" class="compare-link">Memory Comparison</a>
+        <div class="tech-stack">
+            <p>Powered by</p>
+            <strong>Hindsight × Groq</strong>
+        </div>
+
+    </aside>
+
+    <main class="main" id="workspace">
+
+        <header class="topbar">
+            <div>
+                <h2>Support Workspace</h2>
+                <p>Context-aware customer conversations</p>
+            </div>
+            <span class="online" id="connectionStatus">
+                Connecting...
+            </span>
+            <button type="button" id="logoutButton" class="logout-button">
+                Sign out
+            </button>
+        </header>
+
+        <div class="stats">
+            <div class="stat-card">
+                <span>MEMORY STATUS</span>
+                <h2 id="memoryStatus">Enabled</h2>
+            </div>
+            <div class="stat-card">
+                <span>MEMORIES RETRIEVED</span>
+                <h2 id="memoryCount">0</h2>
+            </div>
+            <div class="stat-card">
+                <span>RESPONSE TIME</span>
+                <h2 id="responseTime">--</h2>
+            </div>
+        </div>
+
+        <section class="chat-panel">
+
+            <div class="chat-header">
+                <div class="ai-avatar">AI</div>
+                <div>
+                    <h3>RecallDesk Assistant</h3>
+                    <small>Intelligent customer support agent</small>
+                </div>
+            </div>
+
+            <div id="chatMessages" class="chat-messages">
+                <div class="welcome">
+                    <h1>Support that remembers.</h1>
+                    <p>Select a customer and start a conversation.</p>
+                </div>
+            </div>
+
+            <form id="chatForm" class="chat-input">
+                <input
+                    type="text"
+                    id="messageInput"
+                    placeholder="Enter customer message..."
+                    autocomplete="off"
+                    required
+                >
+                <button id="sendButton" type="submit">Send →</button>
+            </form>
+
+        </section>
+
+    </main>
+
+    <aside class="memory-panel" id="memoryInsights">
+
+        <div class="section-label">LIVE INTELLIGENCE</div>
+        <h2>Memory Insights</h2>
+        <p>Understand what your AI remembers.</p>
+
+        <div class="bank-card">
+            <small>ACTIVE MEMORY BANK</small>
+            <strong id="bankId">Not selected</strong>
+        </div>
+
+        <div class="memory-heading">
+            <h3>Retrieved Memories</h3>
+            <span id="memoryBadge">0</span>
+        </div>
+
+        <div id="memoryList">
+            <div class="empty-memory">
+                Retrieved customer memories will appear here.
+            </div>
+        </div>
+
+        <div class="pipeline">
+            <h3>Memory Pipeline</h3>
+            <div>01 · Customer Message</div>
+            <div>02 · Hindsight Recall</div>
+            <div>03 · Groq Intelligence</div>
+            <div>04 · Hindsight Retain</div>
+        </div>
+
+    </aside>
+
+</div>
+
+<nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+    <a href="#workspace" aria-label="Open workspace">
+        <span aria-hidden="true">⌂</span>
+        <small>Workspace</small>
+    </a>
+    <a href="#memoryInsights" aria-label="Open memory insights">
+        <span aria-hidden="true">◈</span>
+        <small>Memories</small>
+    </a>
+    <a href="/compare.html" aria-label="Open memory comparison">
+        <span aria-hidden="true">⇄</span>
+        <small>Compare</small>
+    </a>
+</nav>
+
+<script src="auth.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

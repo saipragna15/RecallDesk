@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RecallDesk | Memory Comparison</title>
+    <link rel="stylesheet" href="style.css?v=20261217b">
+    <link rel="stylesheet" href="compare.css?v=20261217b">
+</head>
+<body>
+
+<div class="compare-page">
+
+    <header class="compare-header">
+        <div class="brand">
+            <div class="logo">R</div>
+            <div>
+                <h2>RecallDesk</h2>
+                <small>Memory Intelligence Lab</small>
+            </div>
+        </div>
+        <div class="compare-actions">
+            <a href="/">Back to Workspace</a>
+            <button type="button" id="logoutButton" class="logout-button">
+                Sign out
+            </button>
+        </div>
+    </header>
+
+    <section class="compare-hero">
+        <span class="eyebrow">THE MEMORY ADVANTAGE</span>
+        <h1>Same question. Different intelligence.</h1>
+        <p>Discover how persistent AI memory transforms customer support.</p>
+    </section>
+
+    <section class="compare-controls">
+        <div>
+            <label>Business</label>
+            <select id="business"></select>
+        </div>
+        <div>
+            <label>Customer</label>
+            <select id="customer"></select>
+        </div>
+
+        <div class="question">
+            <label>Customer Question</label>
+            <input id="question"
+                value="Do you remember my previous internet problem?">
+        </div>
+
+        <button id="compareButton">Compare Intelligence</button>
+    </section>
+
+    <div id="compareStatus"></div>
+
+    <section class="comparison-grid">
+
+        <article class="comparison-card standard">
+            <span class="comparison-tag">STANDARD AI</span>
+            <h2>Without Memory</h2>
+            <p>No previous customer context</p>
+            <div class="metric">0 memories retrieved</div>
+            <div id="withoutMemory" class="answer">
+                Response will appear here.
+            </div>
+        </article>
+
+        <article class="comparison-card enhanced">
+            <span class="comparison-tag">HINDSIGHT POWERED</span>
+            <h2>With Memory</h2>
+            <p>Persistent customer intelligence</p>
+            <div class="metric" id="retrievedCount">
+                0 memories retrieved
+            </div>
+            <div id="withMemory" class="answer">
+                Response will appear here.
+            </div>
+        </article>
+
+    </section>
+
+    <section class="evidence">
+        <h2>Memory Evidence</h2>
+        <p>Actual memories retrieved from Hindsight.</p>
+        <div id="evidenceList"></div>
+    </section>
+
+</div>
+
+<script src="auth.js"></script>
+<script src="compare.js"></script>
+</body>
+</html>

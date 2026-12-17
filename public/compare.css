@@ -1,0 +1,224 @@
+.compare-page {
+    max-width: 1400px;
+    margin: auto;
+    padding: 30px;
+}
+
+.compare-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.compare-header,
+.compare-hero,
+.compare-controls,
+.comparison-card,
+.evidence {
+    animation: riseIn 0.65s ease-out both;
+}
+
+.compare-hero {
+    animation-delay: 0.08s;
+}
+
+.compare-controls {
+    animation-delay: 0.16s;
+    backdrop-filter: blur(18px);
+}
+
+.comparison-card {
+    animation-delay: 0.24s;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.comparison-card:hover {
+    transform: translateY(-5px);
+}
+
+.compare-header .brand {
+    margin-bottom: 0;
+}
+
+.compare-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logout-button {
+    color: #c4b5fd;
+    background: transparent;
+    border: 1px solid #353047;
+    padding: 12px 18px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.compare-header a {
+    color: #c4b5fd;
+    text-decoration: none;
+    border: 1px solid #353047;
+    padding: 12px 18px;
+    border-radius: 10px;
+}
+
+.compare-hero {
+    text-align: center;
+    padding: 60px 10px 40px;
+}
+
+.eyebrow {
+    color: #a78bfa;
+    letter-spacing: 3px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.compare-hero h1 {
+    font-size: clamp(28px, 4vw, 46px);
+    margin: 18px 0;
+    background: linear-gradient(90deg, white, #a78bfa);
+    background-clip: text;
+    color: transparent;
+}
+
+.compare-hero p {
+    font-size: 15px;
+}
+
+.compare-controls {
+    display: grid;
+    grid-template-columns: 1fr 1fr 2fr auto;
+    align-items: end;
+    gap: 16px;
+    padding: 22px;
+    background: #111420;
+    border: 1px solid #252a3b;
+    border-radius: 16px;
+}
+
+.compare-controls label {
+    display: block;
+    color: #929bb0;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.compare-controls select {
+    margin-bottom: 0;
+}
+
+.compare-controls input {
+    width: 100%;
+    padding: 13px;
+    background: #191d2b;
+    border: 1px solid #252a3b;
+    color: white;
+    border-radius: 9px;
+}
+
+.compare-controls button {
+    min-height: 44px;
+}
+
+.comparison-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-top: 24px;
+}
+
+.comparison-card {
+    background: #111420;
+    padding: 26px;
+    border: 1px solid #35394b;
+    border-radius: 18px;
+    min-width: 0;
+}
+
+.enhanced {
+    border-color: #8b5cf6;
+    background: linear-gradient(
+        145deg, #19132c, #111420
+    );
+    box-shadow: 0 0 30px #8b5cf612;
+}
+
+.comparison-tag {
+    color: #929bb0;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+}
+
+.enhanced .comparison-tag {
+    color: #c4b5fd;
+}
+
+.comparison-card h2 {
+    margin: 16px 0 10px;
+    font-size: 27px;
+}
+
+.metric {
+    margin: 22px 0;
+    padding: 14px;
+    background: #ffffff08;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+.enhanced .metric {
+    color: #c4b5fd;
+    background: #8b5cf615;
+}
+
+.answer {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    font-size: 14px;
+    line-height: 1.8;
+    min-height: 180px;
+}
+
+.evidence {
+    margin-top: 25px;
+    background: #111420;
+    border: 1px solid #252a3b;
+    border-radius: 16px;
+    padding: 25px;
+}
+
+.evidence p {
+    margin: 10px 0 20px;
+}
+
+#compareStatus {
+    color: #c4b5fd;
+    text-align: center;
+    margin-top: 18px;
+}
+
+@media (max-width: 900px) {
+    .compare-controls,
+    .comparison-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .compare-page {
+        padding: 16px;
+    }
+
+    .compare-header {
+        flex-wrap: wrap;
+    }
+
+    .compare-header a,
+    .compare-header button,
+    .compare-controls button,
+    .compare-controls input,
+    .compare-controls select {
+        min-height: 48px;
+    }
+}
